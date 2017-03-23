@@ -1,6 +1,6 @@
 Quick and dirty roadmap. More of a feature/ideas list
 # 1.0
-* CRUD Candidates
+* ~CRUD Candidates~
 * Application : Assign Candidates to Job(s)
 * Comments on an application
 * Vote up/down for an application
